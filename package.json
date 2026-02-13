@@ -10,10 +10,14 @@
     "author": "Lukas Wagner",
     "license": "MIT",
     "devDependencies": {
+        "@lukaswagner/webgl-toolkit": "file:../webgl-toolkit/lib",
+        "css-loader": "^7.1.3",
+        "gl-matrix": "^3.4.4",
         "ts-loader": "^9.5.4",
         "typescript": "^5.9.3",
         "webpack": "^5.105.2",
         "webpack-cli": "^6.0.1",
-        "webpack-dev-server": "^5.2.3"
+        "webpack-dev-server": "^5.2.3",
+        "webpack-glsl-loader": "^1.0.1"
     }
 }

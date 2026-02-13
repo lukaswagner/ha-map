@@ -26,13 +26,18 @@ export default function () {
                     use: { loader: 'ts-loader' },
                 },
                 {
-                    test: /\.html$/,
+                    test: /\.(html|css)$/,
                     type: 'asset/source',
+                },
+                {
+                    test: /\.(glsl|vert|frag)$/,
+                    use: { loader: 'webpack-glsl-loader' },
                 },
             ],
         },
         devServer: {
             hot: false,
+            liveReload: false,
             headers: {
                 "Access-Control-Allow-Origin": "*",
                 "Access-Control-Allow-Methods": "GET, POST, PUT, DELETE, PATCH, OPTIONS",

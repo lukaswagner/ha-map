@@ -6,6 +6,7 @@
         "target": "ES2022",
         "lib": ["ES2022", "DOM"],
         "allowSyntheticDefaultImports": true,
+        "strictPropertyInitialization": false,
     },
-    "files": ["./src/index.ts"],
+    "include": ["./src/*.ts"],
 }
